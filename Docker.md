@@ -4,4 +4,4 @@
 
 `rm -rf .db`
 
-`docker rm <IMAGE_ID>`
+`docker rmi <IMAGE_ID>`
