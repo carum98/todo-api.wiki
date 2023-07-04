@@ -1,1 +1,1 @@
-Welcome to the todo-api wiki!
+`docker-compose down -v && rm -rf .db && docker rmi todo-api`
